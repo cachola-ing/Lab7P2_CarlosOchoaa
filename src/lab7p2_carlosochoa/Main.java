@@ -19,6 +19,8 @@ public class Main extends javax.swing.JFrame {
      */
     public Main() {
         initComponents();
+        
+        
     }
 
     /**
@@ -34,14 +36,27 @@ public class Main extends javax.swing.JFrame {
         TBmain = new javax.swing.JTabbedPane();
         TBinicio = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
-        jLabel3 = new javax.swing.JLabel();
+        lblDia = new javax.swing.JLabel();
+        lblMonedas = new javax.swing.JLabel();
         btnSembrar = new javax.swing.JButton();
         btnAdministrar = new javax.swing.JButton();
         btnVender = new javax.swing.JButton();
         btnEstadisticas = new javax.swing.JButton();
         btnSalir = new javax.swing.JButton();
         TBsembrar = new javax.swing.JPanel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        jLabel6 = new javax.swing.JLabel();
+        jcbSemilla = new javax.swing.JComboBox<>();
+        jcbParcela = new javax.swing.JComboBox<>();
+        jLabel7 = new javax.swing.JLabel();
+        jLabel8 = new javax.swing.JLabel();
+        jLabel9 = new javax.swing.JLabel();
+        jLabel10 = new javax.swing.JLabel();
+        jButton1 = new javax.swing.JButton();
+        jLabel11 = new javax.swing.JLabel();
         TBgranja = new javax.swing.JPanel();
         TBmercado = new javax.swing.JPanel();
         TBestadisticas = new javax.swing.JPanel();
@@ -54,9 +69,9 @@ public class Main extends javax.swing.JFrame {
 
         jLabel1.setText("STARDEW VALLEY - FARM MANAGER");
 
-        jLabel2.setText("Dia: 1");
+        lblDia.setText("Dia: 1");
 
-        jLabel3.setText("Monedas: 67");
+        lblMonedas.setText("Monedas: 67");
 
         btnSembrar.setText("Sembrar Cultivos");
         btnSembrar.setPreferredSize(new java.awt.Dimension(140, 32));
@@ -68,12 +83,27 @@ public class Main extends javax.swing.JFrame {
 
         btnAdministrar.setText("Administrar Granja");
         btnAdministrar.setPreferredSize(new java.awt.Dimension(140, 32));
+        btnAdministrar.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnAdministrarMouseClicked(evt);
+            }
+        });
 
         btnVender.setText("Vender Productos");
         btnVender.setPreferredSize(new java.awt.Dimension(140, 32));
+        btnVender.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnVenderMouseClicked(evt);
+            }
+        });
 
         btnEstadisticas.setText("Ver Estadisticas");
         btnEstadisticas.setPreferredSize(new java.awt.Dimension(140, 32));
+        btnEstadisticas.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnEstadisticasMouseClicked(evt);
+            }
+        });
 
         btnSalir.setBackground(new java.awt.Color(255, 0, 51));
         btnSalir.setForeground(new java.awt.Color(255, 255, 255));
@@ -90,9 +120,9 @@ public class Main extends javax.swing.JFrame {
             TBinicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(TBinicioLayout.createSequentialGroup()
                 .addGap(190, 190, 190)
-                .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(lblDia, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jLabel3)
+                .addComponent(lblMonedas)
                 .addGap(176, 176, 176))
             .addGroup(TBinicioLayout.createSequentialGroup()
                 .addGroup(TBinicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -120,8 +150,8 @@ public class Main extends javax.swing.JFrame {
                 .addComponent(jLabel1)
                 .addGap(18, 18, 18)
                 .addGroup(TBinicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel2)
-                    .addComponent(jLabel3))
+                    .addComponent(lblDia)
+                    .addComponent(lblMonedas))
                 .addGap(62, 62, 62)
                 .addGroup(TBinicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(btnSembrar, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -137,15 +167,104 @@ public class Main extends javax.swing.JFrame {
 
         TBmain.addTab("tab1", TBinicio);
 
+        jLabel2.setText("Comprar y Sembrar");
+
+        jLabel3.setText("Dia");
+
+        jLabel4.setText("Monedas");
+
+        jLabel5.setText("Semila");
+
+        jLabel6.setText("Parcela Disponible:");
+
+        jcbSemilla.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Chirivia", "Papa", "Coliflor", "Fresa", "Melon" }));
+
+        jcbParcela.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
+
+        jLabel7.setText("Costo semilla");
+
+        jLabel8.setText("Precio de venta");
+
+        jLabel9.setText("Crecimiento de semilla");
+
+        jLabel10.setText("Unidades por cosecha");
+
+        jButton1.setText("Comprar y Sembrar");
+
+        jLabel11.setText("Seleccione una semilla y parcela disponible");
+
         javax.swing.GroupLayout TBsembrarLayout = new javax.swing.GroupLayout(TBsembrar);
         TBsembrar.setLayout(TBsembrarLayout);
         TBsembrarLayout.setHorizontalGroup(
             TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 800, Short.MAX_VALUE)
+            .addGroup(TBsembrarLayout.createSequentialGroup()
+                .addGap(70, 70, 70)
+                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jLabel4)
+                .addGap(167, 167, 167))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, TBsembrarLayout.createSequentialGroup()
+                .addContainerGap(201, Short.MAX_VALUE)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(TBsembrarLayout.createSequentialGroup()
+                        .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jLabel6))
+                        .addGap(94, 94, 94)
+                        .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(jcbSemilla, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(jcbParcela, javax.swing.GroupLayout.PREFERRED_SIZE, 245, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addGroup(TBsembrarLayout.createSequentialGroup()
+                        .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel7)
+                            .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(jLabel9)
+                            .addComponent(jLabel10, javax.swing.GroupLayout.PREFERRED_SIZE, 122, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addGap(158, 158, 158))
+            .addGroup(TBsembrarLayout.createSequentialGroup()
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(TBsembrarLayout.createSequentialGroup()
+                        .addGap(338, 338, 338)
+                        .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jButton1)
+                            .addComponent(jLabel2)))
+                    .addGroup(TBsembrarLayout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(jLabel11, javax.swing.GroupLayout.PREFERRED_SIZE, 313, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         TBsembrarLayout.setVerticalGroup(
             TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 415, Short.MAX_VALUE)
+            .addGroup(TBsembrarLayout.createSequentialGroup()
+                .addGap(26, 26, 26)
+                .addComponent(jLabel2)
+                .addGap(18, 18, 18)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel3)
+                    .addComponent(jLabel4))
+                .addGap(32, 32, 32)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel5)
+                    .addComponent(jcbSemilla, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(25, 25, 25)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jcbParcela, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel6))
+                .addGap(36, 36, 36)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel7)
+                    .addComponent(jLabel9))
+                .addGap(18, 18, 18)
+                .addGroup(TBsembrarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel8)
+                    .addComponent(jLabel10))
+                .addGap(18, 18, 18)
+                .addComponent(jButton1)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 60, Short.MAX_VALUE)
+                .addComponent(jLabel11)
+                .addGap(23, 23, 23))
         );
 
         TBmain.addTab("tab2", TBsembrar);
@@ -220,6 +339,7 @@ public class Main extends javax.swing.JFrame {
 
     private void btnSembrarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnSembrarMouseClicked
         // TODO add your handling code here:
+        TBmain.setSelectedIndex(1);
         
     }//GEN-LAST:event_btnSembrarMouseClicked
 
@@ -229,6 +349,24 @@ public class Main extends javax.swing.JFrame {
         System.exit(0);
         
     }//GEN-LAST:event_btnSalirMouseClicked
+
+    private void btnAdministrarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnAdministrarMouseClicked
+        // TODO add your handling code here:
+                TBmain.setSelectedIndex(2);
+
+    }//GEN-LAST:event_btnAdministrarMouseClicked
+
+    private void btnVenderMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnVenderMouseClicked
+        // TODO add your handling code here:
+                TBmain.setSelectedIndex(3);
+
+    }//GEN-LAST:event_btnVenderMouseClicked
+
+    private void btnEstadisticasMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnEstadisticasMouseClicked
+        // TODO add your handling code here:
+                TBmain.setSelectedIndex(4);
+
+    }//GEN-LAST:event_btnEstadisticasMouseClicked
 
     /**
      * @param args the command line arguments
@@ -267,9 +405,22 @@ public class Main extends javax.swing.JFrame {
     private javax.swing.JButton btnSalir;
     private javax.swing.JButton btnSembrar;
     private javax.swing.JButton btnVender;
+    private javax.swing.JButton jButton1;
     private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JComboBox<String> jcbParcela;
+    private javax.swing.JComboBox<String> jcbSemilla;
+    private javax.swing.JLabel lblDia;
+    private javax.swing.JLabel lblMonedas;
     // End of variables declaration//GEN-END:variables
 }
