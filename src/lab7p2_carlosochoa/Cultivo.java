@@ -17,7 +17,7 @@ public class Cultivo {
     private int cantDisponible;
     private int cantVendida;
 
-    public Cultivo(String nombre, int costoSemilla, int diasCrecimiento, int unidadesCosecha, int precioVenta, int cantDisponible, int cantVendida) {
+    public Cultivo(String nombre, int costoSemilla, int diasCrecimiento, int unidadesCosecha, int precioVenta) {
         this.nombre = nombre;
         this.costoSemilla = costoSemilla;
         this.diasCrecimiento = diasCrecimiento;
